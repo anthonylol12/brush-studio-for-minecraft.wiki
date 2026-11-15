@@ -6,7 +6,7 @@ La app no inventa comandos: todo procede de la documentación oficial de cada pl
 |---|---|---|
 | **FastAsyncWorldEdit (FAWE)** | Comandos de pincel, máscaras y patrones | Verificado |
 | **WorldEdit** | Comandos de pincel, máscaras y patrones | Verificado |
-| **Arceon** | `/arcbrush boulder` y `cube`; el resto usa los comandos de FAWE | Verificado |
+| **Arceon** | `/arcbrush boulder` y `cube` (también `/ab` o `//ab`); el resto usa los comandos de FAWE. Sintaxis de `//terragen` y `//loft` en la Enciclopedia | Verificado |
 | **FastAsyncVoxelSniper** | `/b bb`, `/b e melt`, `/b e fill`, `/b over` | Parcial (la propia wiki avisa de partes desactualizadas) |
 | **ezEdits** | Comandos extra (`//ezspline`, `//ezbrush`) y símbolos | Parcial |
 | **goPaint / goPaintAdvanced** | Receta de menú (pasos de su interfaz) | Parcial / Verificado |

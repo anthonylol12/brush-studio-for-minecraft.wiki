@@ -20,7 +20,7 @@
 En las notas de cada release figura el **SHA-256** del instalador. Puede compararlo en PowerShell:
 
 ```powershell
-Get-FileHash "$env:USERPROFILE\Downloads\Brush-Studio-for-Minecraft-Setup-0.3.2.exe" -Algorithm SHA256
+Get-FileHash "$env:USERPROFILE\Downloads\Brush-Studio-for-Minecraft-Setup-<versión>.exe" -Algorithm SHA256
 ```
 
 Si el valor coincide, el archivo es exactamente el publicado.

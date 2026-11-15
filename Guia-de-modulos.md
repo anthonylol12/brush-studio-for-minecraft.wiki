@@ -20,7 +20,7 @@
 
 ## Formas y ruido
 
-Las formas con un **punto naranja** en la esquina del botón no generan comando en el plugin elegido: solo se simulan. La sección **Ruido** deforma el borde de la forma o reparte los materiales en manchas; es solo de simulación.
+Las formas con un **punto naranja** en la esquina del botón no generan comando en el plugin elegido: solo se simulan. La sección **Ruido** deforma el borde de la forma o reparte los materiales en manchas. La deformación de la forma es solo de simulación. El reparto de materiales, con dos o más bloques, se exporta a FAWE y Arceon como patrón de ruido: elija el tipo en **Tipo en FAWE** (Perlin, Simplex, Ridged multifractal o Voronoi). Ejemplo: `//brush sphere #perlin[5][stone_bricks,cobblestone] 6`. FAWE usa su propio ruido, así que el resultado no coincide bloque a bloque con la vista previa.
 
 ## Máscaras
 
